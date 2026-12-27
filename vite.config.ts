@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/beauty/',
+    base: '/pegion-loft/',
     build: {
       outDir: 'dist',
       assetsDir: 'assets',
