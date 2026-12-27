@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: './',
+    base: '/beauty/',
     build: {
       outDir: 'dist',
       assetsDir: 'assets',
