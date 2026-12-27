@@ -1,0 +1,6 @@
+{
+  "name": "Pigeon Loft",
+  "description": "A modern showcase for Pigeon Loft featuring heritage breeding stock, racing and fancy pigeon breeds, architectural loft gallery, care services, and direct inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
